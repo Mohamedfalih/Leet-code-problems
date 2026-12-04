@@ -268,6 +268,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0890-find-and-replace-pattern](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0929-unique-email-addresses](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0929-unique-email-addresses/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1143-longest-common-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
@@ -292,6 +293,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0518-coin-change-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0518-coin-change-ii/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1143-longest-common-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Memoization
@@ -735,4 +737,8 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0518-coin-change-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0518-coin-change-ii/) | Medium |
+## Longest Common Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1143-longest-common-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
