@@ -88,6 +88,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0300-longest-increasing-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0322-coin-change](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0414-third-maximum-number/) | Easy |
@@ -293,6 +294,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0131-palindrome-partitioning](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0322-coin-change/) | Medium |
 | [0392-is-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0509-fibonacci-number/) | Easy |
 | [0518-coin-change-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0518-coin-change-ii/) | Medium |
@@ -631,6 +633,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0112-path-sum](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0112-path-sum/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0200-number-of-islands/) | Medium |
+| [0322-coin-change](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0322-coin-change/) | Medium |
 | [0463-island-perimeter](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0547-number-of-provinces](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0547-number-of-provinces/) | Medium |
@@ -737,10 +740,12 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0518-coin-change-ii/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0518-coin-change-ii/) | Medium |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
