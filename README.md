@@ -267,6 +267,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0438-find-all-anagrams-in-a-string](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0443-string-compression](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0443-string-compression/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0583-delete-operation-for-two-strings](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0709-to-lower-case](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0771-jewels-and-stones/) | Easy |
@@ -302,6 +303,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0392-is-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0509-fibonacci-number/) | Easy |
 | [0518-coin-change-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0518-coin-change-ii/) | Medium |
+| [0583-delete-operation-for-two-strings](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -754,6 +756,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0583-delete-operation-for-two-strings](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
