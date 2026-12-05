@@ -201,6 +201,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0013-roman-to-integer/) | Easy |
+| [0062-unique-paths](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0069-sqrtx/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0171-excel-sheet-column-number/) | Easy |
@@ -288,6 +289,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0022-generate-parentheses](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0053-maximum-subarray/) | Medium |
+| [0062-unique-paths](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0062-unique-paths/) | Medium |
 | [0072-edit-distance](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0072-edit-distance/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
@@ -755,4 +757,8 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
