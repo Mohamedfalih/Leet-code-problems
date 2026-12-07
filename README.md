@@ -174,6 +174,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0073-set-matrix-zeroes](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0146-lru-cache/) | Medium |
 | [0202-happy-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0202-happy-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0205-isomorphic-strings/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -403,6 +404,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0146-lru-cache/) | Medium |
 | [0155-min-stack](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0303-range-sum-query-immutable/) | Easy |
@@ -419,6 +421,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0138-copy-list-with-random-pointer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0143-reorder-list/) | Medium |
+| [0146-lru-cache](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0146-lru-cache/) | Medium |
 | [0206-reverse-linked-list](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
@@ -766,4 +769,8 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0062-unique-paths/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
