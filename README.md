@@ -586,6 +586,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0145-binary-tree-postorder-traversal](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0207-course-schedule/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0463-island-perimeter](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
@@ -642,6 +643,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0112-path-sum](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0112-path-sum/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0207-course-schedule/) | Medium |
 | [0322-coin-change](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0322-coin-change/) | Medium |
 | [0463-island-perimeter](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
@@ -687,6 +689,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0547-number-of-provinces/) | Medium |
 | [0743-network-delay-time](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0797-all-paths-from-source-to-target/) | Medium |
@@ -697,6 +700,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0207-course-schedule/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -711,6 +715,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0207-course-schedule/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
