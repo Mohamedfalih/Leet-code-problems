@@ -16,22 +16,12 @@ class Solution {
             suffix[i] = suffix[i+1] + nums[i];
         }
 
-        //edge case for left index
-        if(suffix[1] == 0){
-            return 0;
-        }
-
-        for(int i = 1 ; i < n-1 ; i++){
-            if(prefix[i-1] == suffix[i+1]){
+        for(int i = 0 ; i < n ; i++){
+            if(prefix[i] == suffix[i]){
                 return i;
             }
         }
-        
-        //edge case for right index
-        if(prefix[n-2] == 0){
-            return n-1;
-        }
-
+    
         return -1;
     }
 }
