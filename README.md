@@ -173,6 +173,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0001-two-sum](https://github.com/Mohamedfalih/Leet-code-problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0013-roman-to-integer/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0127-word-ladder](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0127-word-ladder/) | Hard |
 | [0138-copy-list-with-random-pointer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0138-copy-list-with-random-pointer/) | Medium |
@@ -255,6 +256,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0013-roman-to-integer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0013-roman-to-integer/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0022-generate-parentheses/) | Medium |
 | [0072-edit-distance](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0072-edit-distance/) | Medium |
@@ -518,6 +520,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0046-permutations/) | Medium |
