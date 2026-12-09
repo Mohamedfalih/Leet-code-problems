@@ -67,6 +67,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0051-n-queens](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0056-merge-intervals/) | Medium |
+| [0066-plus-one](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0078-subsets](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0078-subsets/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
@@ -206,6 +207,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0062-unique-paths](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0062-unique-paths/) | Medium |
+| [0066-plus-one](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0069-sqrtx/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0171-excel-sheet-column-number/) | Easy |
