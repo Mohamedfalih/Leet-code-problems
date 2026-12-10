@@ -24,3 +24,5 @@ class Solution {
         return true;
     }
 }
+//O(81) => O(1) => Time
+//O(81) => O(1) => Space
