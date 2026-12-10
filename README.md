@@ -61,6 +61,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0027-remove-element](https://github.com/Mohamedfalih/Leet-code-problems/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0036-valid-sudoku](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0046-permutations/) | Medium |
@@ -179,6 +180,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0036-valid-sudoku](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0036-valid-sudoku/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0127-word-ladder](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0127-word-ladder/) | Hard |
 | [0138-copy-list-with-random-pointer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0138-copy-list-with-random-pointer/) | Medium |
@@ -500,6 +502,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0036-valid-sudoku/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0200-number-of-islands](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
