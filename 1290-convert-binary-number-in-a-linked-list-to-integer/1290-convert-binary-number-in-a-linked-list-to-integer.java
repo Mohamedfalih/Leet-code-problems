@@ -12,24 +12,11 @@ class Solution {
     public int getDecimalValue(ListNode head) {
         
         ListNode curr = head;
-        ListNode prev = null;
-        ListNode prePrev = null;
+        int ans = 0;
 
         while(curr != null){
-            prev = curr;
+            ans = ans << 1 | curr.val;
             curr = curr.next;
-            prev.next = prePrev;
-            prePrev = prev;
-        }
-
-        ListNode i = prePrev;
-        int ans = 0;
-        int pow = 0;
-
-        while(i != null){
-            ans += (i.val * Math.pow(2 , pow));
-            pow++;
-            i = i.next;
         }
         return ans;
     }
