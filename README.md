@@ -233,6 +233,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0507-perfect-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [3099-harshad-number](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/3099-harshad-number/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
@@ -456,6 +457,7 @@ Solve at least *one problem per day* to sharpen my coding skills and prepare for
 | [0234-palindrome-linked-list](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Mohamedfalih/Leet-code-problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
